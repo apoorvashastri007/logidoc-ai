@@ -1,0 +1,18 @@
+version: "3.8"
+
+services:
+  backend:
+    build: ./backend
+    ports:
+      - "8000:8000"
+    container_name: logidoc-backend
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "8501:8501"
+    environment:
+      - LOGIDOC_API_URL=http://backend:8000
+    depends_on:
+      - backend
+    container_name: logidoc-frontend

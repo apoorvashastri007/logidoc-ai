@@ -1,0 +1,35 @@
+COMMERCIAL INVOICE
+
+Invoice Number: INV-2026-00451
+Date: 14/06/2026
+
+Shipper: Orion Freight Logistics Pvt Ltd, Bengaluru, India
+Consignee: Atlas Global Trading Inc, Rotterdam, Netherlands
+
+Bill of Lading No: BL-IN-RT-88234
+Container Number: MSCU1234567
+Vessel: MSC Reliance V.221
+
+Port of Loading: Mumbai, India
+Port of Discharge: Rotterdam, Netherlands
+
+HS Code: 8517.62.00
+Description of Goods: Networking equipment - industrial routers, 240 units
+Gross Weight: 3,250 kg
+Net Weight: 2,980 kg
+
+Total Invoice Value: USD 184,500.00
+Terms of Payment: Letter of Credit at sight
+Incoterms: FOB Mumbai
+
+Customs Declaration:
+This shipment has been declared for export under the Foreign Trade Policy of India.
+The goods are classified under HS Code 8517.62.00 and are subject to a standard
+export duty exemption. All packages have been inspected and sealed by customs
+authorities at the port of loading. The exporter, Orion Freight Logistics Pvt Ltd,
+certifies that the information provided in this invoice is true and accurate to
+the best of their knowledge.
+
+Remarks: Shipment scheduled to depart on 18/06/2026 and is expected to arrive at
+the Port of Rotterdam by 12/07/2026. Please notify the consignee, Atlas Global
+Trading Inc, upon vessel departure and again 48 hours prior to arrival.
